@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cooperative Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #34495e;
+    }
+    nav a {
+      color: white;
+      padding: 1rem;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #1abc9c;
+    }
+    section {
+      padding: 2rem;
+    }
+    .members, .projects, .contact {
+      background: white;
+      margin: 1rem auto;
+      padding: 1.5rem;
+      border-radius: 8px;
+      max-width: 800px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #2c3e50;
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PHOMCO Cooperative</h1>
+    <p>Working together for shared success</p>
+  </header>
+
+  <nav>
+    <a href="#members">Members</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="members" class="members">
+    <h2>Our Members</h2>
+    <p>We are a diverse group of individuals collaborating for mutual benefit.</p>
+    <ul>
+      <li>Alonge Kehinde – Chairperson</li>
+      <li>Gafar Raji – Treasurer</li>
+      <li>Lawal Abeeb – Project Coordinator</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Current Projects</h2>
+    <p>Here are some initiatives we’re working on:</p>
+    <ul>
+      <li>Hospital Mosque</li>
+      <li>Local Market Development</li>
+      <li>Educational Workshops</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="submitForm(event)">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" required><br><br>
+      
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" required><br><br>
+      
+      <label for="message">Message:</label><br>
+      <textarea id="message" rows="4" required></textarea><br><br>
+      
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 PHOMCO Cooperative. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function submitForm(event) {
+      event.preventDefault();
+      alert("Thank you for contacting us! We'll get back to you soon.");
+    }
+  </script>
+</body>
+</html>
